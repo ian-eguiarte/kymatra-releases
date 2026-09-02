@@ -27,7 +27,7 @@ That should say `accepted` and `source=Notarized Developer ID`.
 
 ## Requirements
 
-macOS 26.5 or later, Apple silicon.
+macOS 26.0 or later, Apple silicon.
 
 ## Anything else
 
